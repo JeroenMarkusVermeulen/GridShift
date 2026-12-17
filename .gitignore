@@ -1,0 +1,9 @@
+*.db*
+__pycache__/
+.venv/
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+*.sln
